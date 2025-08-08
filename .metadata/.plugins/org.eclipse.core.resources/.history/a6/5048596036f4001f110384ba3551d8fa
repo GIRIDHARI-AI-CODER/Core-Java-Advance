@@ -1,0 +1,10 @@
+package app11;
+class D{
+	void test () throws CloneNotSupportedException{
+		D obj = (D) clone();
+		System.out.println("done");
+	}
+}
+public class M4 {
+
+}

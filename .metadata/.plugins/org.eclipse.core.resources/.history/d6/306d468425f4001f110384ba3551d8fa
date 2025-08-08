@@ -1,0 +1,10 @@
+package app10;
+class A{
+	int i;
+}
+public class M1 {
+	public static void main(String[] args) throws Exception {
+		A a1 = new A();
+		
+	}
+}

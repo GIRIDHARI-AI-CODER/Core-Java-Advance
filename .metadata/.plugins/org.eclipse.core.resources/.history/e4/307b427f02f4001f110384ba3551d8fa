@@ -1,0 +1,14 @@
+package app9;
+class F{
+	int i;
+	F(int i ){
+		this.i = i;
+	}
+	@Override
+	public boolean equals(Object obj) {
+		return this.i == ((F)obj).i;
+	}
+}
+public class M6 {
+
+}

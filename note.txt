@@ -1,0 +1,13 @@
+app1	:	Scanner
+app2	:	wrapper classes
+app3	:	auto boxing, auto unboxing and var args
+app4	:	Exception handling
+app5	:	inner classes  and lambda expressions
+app6	:	triangle patterns
+app7	:	the need of the inner classes
+app8	:	Generics
+appp9   :       Object class's toString(), hashCode() and equals (Object obj) methods   
+app10   :        Reflection API
+app11   :      clone
+app12   :       garbage collection
+

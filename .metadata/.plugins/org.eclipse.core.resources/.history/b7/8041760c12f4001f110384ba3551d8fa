@@ -1,0 +1,24 @@
+package app9;
+
+class J{
+	int a;
+	double b;
+	J(int a, double b){
+		this.a = a;
+		this.b = b;
+	}
+	@Override
+	public int hashCode() {
+		String s1 =Integer.toString(a);
+		String s2 = Double.toString(b);
+		int hash = s1.hashCode()+ s2.hashCode();
+		return hash;
+	}
+}
+
+
+
+
+public class M11 {
+
+}

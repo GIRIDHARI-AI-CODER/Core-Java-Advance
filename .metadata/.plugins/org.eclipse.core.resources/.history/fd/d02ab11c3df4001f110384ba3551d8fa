@@ -1,0 +1,18 @@
+package app11;
+class P{
+	int i;
+	
+}
+
+class Q implements Cloneable{
+	int j;
+	String s1;
+	P p1;
+	Q  getDuplicate() throws CloneNotSupportedException{
+		Q obj = (Q) clone();
+		return obj;
+	}
+}
+public class m6 {
+
+}

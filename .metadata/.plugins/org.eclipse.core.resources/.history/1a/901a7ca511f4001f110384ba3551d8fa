@@ -1,0 +1,17 @@
+package app9;
+
+class J{
+	int a;
+	double b;
+	J(int a, double b){
+		this.a = a;
+		this.b = b;
+	}
+}
+
+
+
+
+public class M11 {
+
+}

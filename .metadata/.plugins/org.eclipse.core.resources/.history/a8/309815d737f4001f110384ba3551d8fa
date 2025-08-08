@@ -1,0 +1,12 @@
+package app11;
+class E implements Cloneable{
+	int i;
+	
+	E getDuplicate() throws CloneNotSupportedException{
+		E obj = (E) clone();
+		return obj;
+	}
+}
+public class M12 {
+
+}

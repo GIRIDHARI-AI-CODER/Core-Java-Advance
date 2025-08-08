@@ -1,0 +1,22 @@
+package app10;
+class B{
+	int param1;
+}
+class C {
+	int field1;
+}
+public class M2 {
+	public static void main(String[] args)throws Exception
+	{
+		B b1 = new B();
+		printDetails(b1);
+		System.out.println("------------");
+		C c1 = new C();
+		printDetails(c1);
+	}
+	
+	static void printDetails(Object obj) throws Exception
+	{
+	
+	}
+}

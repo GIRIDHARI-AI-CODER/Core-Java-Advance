@@ -1,0 +1,17 @@
+package app10;
+class A{
+	int i;
+}
+public class M1 {
+	public static void main(String[] args) throws Exception {
+		A a1 = new A();
+		
+		Class c1 =a1.getClass();
+		System.out.println(c1.getName());
+		System.out.println(c1.getPackageName());
+		System.out.println(c1.getSimpleName());
+		System.out.println(c1.getTypeName());
+		//  System.out.println(c1.get);
+		
+	}
+}

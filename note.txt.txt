@@ -1,0 +1,7 @@
+app1   :  scanner
+app2   : wrapper classes
+app3   : auto boxing,  auto unboxing and var args
+app4   : Exception handling
+app5   : inner classes and lamda expressions
+app6   : tringle patterns
+app7   : the need of inner classes
